@@ -134,7 +134,6 @@ I'm happy to share access or walk you through the codebase in a call!
 | | |
 |---|---|
 | 🌐 **Live App** | [rag-pipeline-aditya-pawar.streamlit.app](https://rag-pipeline-aditya-pawar.streamlit.app) |
-| 👤 **Portfolio** | [adityapawar.com](https://adityapawar.com) |
 | 💼 **LinkedIn** | [linkedin.com/in/aditya-pawar-345908401](https://www.linkedin.com/in/aditya-pawar-345908401) |
 | 📧 **Email** | adityabpawar.work@gmail.com |
 
